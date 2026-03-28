@@ -16,28 +16,45 @@ Welcome to your professional portfolio! This website has been custom-built to sh
 
 - `index.html`: The core structure and content.
 - `style.css`: All styling, layout, and animations.
-- `script.js`: Navigation logic, scroll effects, and form handling.
-- `hero-bg.png`: AI-themed abstract background for the hero section.
-- `resume.pdf`: Placeholder for your CV (replace this with your actual file).
+- `script.js`: Navigation logic, scroll effects, and form handling (updated with real API calls).
+- `backend/`: Node.js/Express backend files.
+    - `server.js`: Express server setup and API endpoints.
+    - `models/Contact.js`: Mongoose schema for MongoDB.
+    - `.env`: API configuration and MongoDB connection string.
 
-## 🛠️ How to Customize
+## ⚙️ Backend Setup (Node.js & MongoDB)
 
-### 1. Update Content
-To change your summary, project descriptions, or contact details, simply edit the text in `index.html`.
+The portfolio now includes a functional backend to store contact form submissions in MongoDB.
 
-### 2. Add Your Resume
-Replace the existing `resume.pdf` with your actual resume file. Ensure the filename matches if you want to keep the link working.
+### Prerequisites:
+- **Node.js**: Installed on your system.
+- **MongoDB**: Installed locally or use a cloud database like [MongoDB Atlas](https://www.mongodb.com/atlas).
 
-### 3. Change the Accent Color
-In `style.css`, you can change the `--primary` and `--secondary` variables at the top of the file to your preferred brand colors.
+### Steps to Run:
+1. **Configure MongoDB**:
+   - Open `backend/.env` and ensure `MONGO_URI` is set to your connection string.
+2. **Install Dependencies**:
+   - Open your terminal and navigate to the backend folder:
+     ```bash
+     cd backend
+     npm install
+     ```
+3. **Start the Server**:
+   ```bash
+   npm start
+   ```
+   *The server will run on `http://localhost:5000`.*
+4. **Test the Form**:
+   - Fill out the "Get In Touch" form on your website.
+   - You should see a "Message sent successfully!" notification.
+   - The data will be saved in your MongoDB `portfolio_db` database.
 
 ## 💻 Tech Stack Used
 
-- **HTML5** (Semantic)
-- **CSS3** (Flexbox, Grid, Variables, Animations)
-- **JavaScript** (Vanilla ES6+)
-- **Lucide Icons** (Scalable vector icons)
-- **Google Fonts** (Inter & Outfit)
+- **Frontend**: HTML5, CSS3, JavaScript (Vanilla ES6+), Lucide Icons.
+- **Backend**: Node.js, Express.js.
+- **Database**: MongoDB (via Mongoose).
+- **Other**: CORS, dotenv, body-parser.
 
 ---
 Built with ❤️ for NITHIYASREE
